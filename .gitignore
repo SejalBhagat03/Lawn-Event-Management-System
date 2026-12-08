@@ -1,0 +1,35 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Puppeteer & Local Cache
+.cache/
+backend/.cache/
+**/node_modules/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite
+.vite/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend Scripts (temporary/debugging)
+backend/*.zip
+backend/checkDB.js
+backend/clearSpecificCaches.js
+backend/createAdmin.js
+backend/listUsers.js
+backend/seeder.js
